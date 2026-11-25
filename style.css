@@ -888,6 +888,12 @@ section[hidden] {
   background: #d6e4ff;
 }
 
+/* Use when the sticker would cover something important at the bottom */
+.photo-card .sticker-top {
+  top: 0.8rem;
+  bottom: auto;
+}
+
 .sticker-date {
   display: block;
   font-size: 0.72rem;
